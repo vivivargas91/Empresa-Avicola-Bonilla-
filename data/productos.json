@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "nombre": "Jaulas Univent 788",
+    "precio": 22,
+    "precioOferta": null,
+    "stock": 10,
+    "coleccion": "Jaulas",
+    "imagen": "img/jaulas-univent-788.jpg",
+    "descripcion": "El sistema Big Dutchman UniVENT 788 es una batería de jaulas automatizada de alta densidad diseñada para gallinas ponedoras.",
+    "caracteristicas": [
+      "Fabricada en alambre con recubrimiento de zinc-aluminio (Zn-Alu)",
+      "Aloja entre 13 y 16 aves por jaula"
+    ],
+    "medidas": [
+      "Frente: 742.5 mm",
+      "Profundidad: 788 mm",
+      "Altura frontal: 540 mm",
+      "Altura posterior: 442 mm",
+      "Superficie útil: 5,855 cm²",
+      "Configuración: de 3 a 8 pisos (hasta 10 o 12 según la región y la estructura del galpón)",
+      "Largo por sección: 2.97 m, con 8 jaulas por piso (4 de cada lado)",
+      "Ancho total de la fila: 1.92 m"
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Jaulas Univent 680",
+    "precio": 30,
+    "precioOferta": null,
+    "stock": 8,
+    "coleccion": "Jaulas",
+    "imagen": "img/jaulas-univent-680.jpg",
+    "descripcion": "El sistema UNIVENT-Starter 680-plus (también conocido como UV-S 680) de la marca alemana Big Dutchman es una batería de jaulas automatizada de varios niveles diseñada específicamente para la cría y recría de pollitas (desde el primer día de vida hasta su traslado a producción).",
+    "medidas": [
+      "Profundidad del compartimento: 680 mm (68 cm)",
+      "Longitud del compartimento: 1,206 mm (120.6 cm)",
+      "Altura del compartimento: 405 mm (estándar) / 445 mm (versión 680-plus)",
+      "Superficie útil por jaula: 8,200 cm² (0.82 m²)",
+      "Anchura total de la fila: 1,700 mm (1.70 m)",
+      "Altura total de la batería: desde 1,990 mm (3 pisos) hasta 5,140 mm (8 pisos)"
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Jaulas PT423",
+    "precio": 770,
+    "precioOferta": null,
+    "notaPrecio": "en adelante",
+    "stock": 5,
+    "coleccion": "Jaulas",
+    "imagen": "img/jaulas-pt423.jpg",
+    "descripcion": "El modelo PT423 (comercializado oficialmente bajo la línea PROFIT-tier® Plus o Profit-Tier B-Plus, específicamente en su configuración de 4 pisos y 23 pulgadas de profundidad) de Big Dutchman es un sistema de jaulas convencionales tipo piramidal (estructura en \"A\") diseñado para la producción intensiva de gallinas ponedoras. Este sistema destaca por adaptarse muy bien tanto a galpones cerrados con ambiente controlado como a naves abiertas en climas tropicales gracias a su ventilación natural entre niveles.",
+    "medidas": [
+      "Niveles (pisos): 4 pisos (también existen variantes de 3 pisos)",
+      "Ancho de cada celda: 24 pulgadas (610 mm)",
+      "Profundidad de celda: 23 pulgadas (584 – 609 mm según catálogo)",
+      "Distancia entre patas de soporte: 8 pies (2,44 metros)",
+      "Capacidad promedio: entre 7 y 9 aves por celda (según densidad y normativa local)"
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Bebederos de campana",
+    "precio": 98,
+    "precioOferta": null,
+    "stock": 25,
+    "coleccion": "Bebederos",
+    "imagen": "img/bebederos-campana.jpg",
+    "descripcion": "Los sistemas de bebederos de campana son equipos suspendidos de suministro abierto de agua diseñados para granjas avícolas comerciales (pollos de engorde, ponedoras, reproductoras y pavos).",
+    "medidas": [
+      "Diámetro aproximado: 340–400 mm",
+      "Altura total aproximada: 640 mm"
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Bebederos de tetina (niple)",
+    "precio": 1.5,
+    "precioOferta": null,
+    "notaPrecio": "por unidad",
+    "stock": 200,
+    "coleccion": "Bebederos",
+    "imagen": "img/bebederos-tetina.jpg",
+    "descripcion": "Es un circuito cerrado de tuberías suspendidas desde el techo mediante cables y tornos (cabrestantes), lo que permite regular su altura conforme crecen las aves. Cada línea incorpora tetinas que liberan agua al ser accionadas por el pico del ave, un regulador de presión con sistema de enjuague y un indicador de nivel de agua.",
+    "medidas": [
+      "Diámetro de la tubería: disponible en 22 mm (estándar para pollos y ponedoras) y 28 mm (recomendado para pavos o climas muy cálidos por mayor demanda de agua)",
+      "Longitud de línea: hasta 60 metros con suministro lateral y hasta 120 metros con suministro central",
+      "Espaciado: las tetinas suelen venir preensambladas en tubos estándar (generalmente de 3 metros) con separaciones habituales de 15 a 30 cm según la densidad de aves"
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "EggSmart",
+    "precio": 2500,
+    "precioOferta": null,
+    "notaPrecio": "en adelante",
+    "stock": 4,
+    "coleccion": "Recolectores de Huevos",
+    "imagen": "img/eggsmart.jpg",
+    "descripcion": "Diseñado para transportar los huevos de forma suave desde las cintas longitudinales hasta la cinta transversal.",
+    "caracteristicas": [
+      "Rendimiento operativo: hasta 9,000 huevos por hora por fila",
+      "Con un peso promedio estándar de 60 g por huevo, soporta un flujo continuo de aproximadamente 540 kg de huevo por hora sin comprometer la integridad de la cáscara",
+      "Se ajusta hasta a 3 niveles"
+    ]
+  },
+  {
+    "id": 7,
+    "nombre": "Noria EC",
+    "precio": 4500,
+    "precioOferta": null,
+    "notaPrecio": "en adelante",
+    "stock": 3,
+    "coleccion": "Recolectores de Huevos",
+    "imagen": "img/noria-ec.jpg",
+    "descripcion": "Elevador vertical de alta eficiencia diseñado para transportar huevos de forma suave y automatizada desde las cintas longitudinales de los nidales o aviarios hacia el transportador transversal principal.",
+    "caracteristicas": [
+      "Permite recolectar hasta 15,000 huevos por hora",
+      "Se ajusta hasta a 6 niveles"
+    ]
+  },
+  {
+    "id": 8,
+    "nombre": "Noria ST",
+    "precio": 6000,
+    "precioOferta": null,
+    "notaPrecio": "en adelante",
+    "stock": 0,
+    "coleccion": "Recolectores de Huevos",
+    "imagen": "img/noria-st.jpg",
+    "descripcion": "Funciona mediante ruedas dosificadoras sincronizadas que transfieren los huevos desde las cintas longitudinales de cada piso hacia una cadena elevadora vertical.",
+    "caracteristicas": [
+      "Soporta hasta 16,500 huevos por hora por elevador",
+      "Se ajusta hasta a 8 niveles"
+    ]
+  },
+  {
+    "id": 9,
+    "nombre": "Relax 2.0",
+    "precio": 3300,
+    "precioOferta": null,
+    "notaPrecio": "en adelante",
+    "stock": 6,
+    "coleccion": "Nidos",
+    "imagen": "img/relax-2-0.jpg",
+    "descripcion": "Nido con sistema de cierre automático y cinta de recolección suave.",
+    "caracteristicas": [
+      "Sistema de cierre automático: la pared posterior expulsa suavemente a las aves y cierra el nidal al terminar la fase de puesta, evitando que las gallinas duerman o encloquen dentro y manteniendo el área limpia",
+      "Techo dividido y ligero: sus cubiertas superiores se levantan de forma independiente, lo que facilita la inspección visual rápida del interior del nidal y de la cinta recolectora",
+      "Cinta de recolección suave: incorpora perforaciones triangulares y apoyo de tres puntos que frenan la velocidad de rodaje del huevo para evitar fisuras o roturas",
+      "Montaje rápido: diseño modular de encaje prácticamente sin tornillos que agiliza su instalación y desarme para limpieza"
+    ]
+  },
+  {
+    "id": 10,
+    "nombre": "Colony 2+",
+    "precio": 3000,
+    "precioOferta": null,
+    "notaPrecio": "en adelante",
+    "stock": 5,
+    "coleccion": "Nidos",
+    "imagen": "img/colony-2-plus.jpg",
+    "descripcion": "Nido con suelo basculante dividido y cinta central de huevos.",
+    "caracteristicas": [
+      "Suelo basculante dividido: al caer la noche, el piso del nidal se inclina automáticamente para que los huevos rueden suavemente hacia la cinta recolectora; al cerrarse por completo, impide que las gallinas duerman o cloquen dentro",
+      "Autolimpieza diaria: el movimiento de inclinación del suelo hace que el polvo y la suciedad caigan de la esterilla, manteniendo el área limpia y reduciendo los huevos sucios",
+      "Cinta central de huevos: ofrece distancias de rodamiento muy cortas y puede ser perforada (especialmente útil en reproductoras para enfriar rápido los huevos fértiles)",
+      "Control de ácaros y fácil inspección: cuenta con un techo abatible y un diseño sin grietas ocultas que facilita la limpieza y previene la proliferación de ácaros rojos"
+    ]
+  },
+  {
+    "id": 11,
+    "nombre": "Fluxx330",
+    "precio": 22,
+    "precioOferta": null,
+    "notaPrecio": "en adelante",
+    "stock": 50,
+    "coleccion": "Comederos",
+    "imagen": "img/fluxx330.jpg",
+    "descripcion": "Plato comedero automático diseñado para la avicultura (engorde de pollos) que abastece a las aves desde el primer día de vida hasta el final del ciclo de producción.",
+    "caracteristicas": [
+      "Mecanismo de llenado de 360°: al apoyarse sobre el suelo durante los primeros días, el plato se llena automáticamente a un nivel alto para facilitar el acceso a los pollitos; al elevar la línea de alimentación según crecen las aves, el mecanismo se cierra y baja el nivel de alimento para evitar desperdicios",
+      "Configuraciones de rejilla: disponible con 5 o 14 brazos flexibles, lo que permite adaptarse al tamaño de las aves y evitar que escarben o queden atrapadas",
+      "Tipos de bandeja: fondo hondo en forma de V o bandeja llana compartimentada, con un borde curvado hacia el interior para reducir pérdidas de alimento",
+      "Mantenimiento sencillo: sistema de encaje sin tornillos y fondo abatible que agiliza la limpieza y desinfección entre lotes",
+      "Opciones adicionales: lengüeta de cierre individual, mecanismo de desbordamiento e iluminación integrada (FlexLED glo) para atraer a los pollitos"
+    ]
+  },
+  {
+    "id": 12,
+    "nombre": "Viva 330",
+    "precio": 12,
+    "precioOferta": 8,
+    "stock": 40,
+    "coleccion": "Comederos",
+    "imagen": "img/viva-330.jpg",
+    "descripcion": "Plato comedero sin rejilla para aves de cualquier edad, ahora en descuento.",
+    "caracteristicas": [
+      "Diseño sin rejilla: permite que las aves de cualquier edad accedan al alimento sin barreras físicas, evitando rozaduras o hematomas en la pechuga",
+      "Mecanismo de llenado 360°: al apoyar el plato en el suelo para pollitos de un día, se abre una ventana circular que eleva el nivel del alimento; al subir la línea de comederos conforme crecen, el mecanismo se cierra solo para evitar desperdicios",
+      "Control de desperdicio: borde curvado hacia adentro y divisiones internas que impiden que los pollos escarben y boten el alimento fuera del plato",
+      "Limpieza y montaje: se arma sin herramientas y permite abrir la base fácilmente para lavarlo con hidrolavadoras a alta presión"
+    ]
+  }
+]
