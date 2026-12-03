@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Empresa Avícola Bonilla | Equipos para granjas avícolas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/admin.js" defer></script>
+  <script src="js/carrito.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#inicio" data-vista="inicio">Empresa Avícola Bonilla</a>
+
+  <nav class="main-nav" aria-label="Principal">
+    <a href="#inicio" data-vista="inicio">Inicio</a>
+    <a href="#catalogo" data-vista="catalogo">Catálogo</a>
+    <a href="#admin" data-vista="admin">Administración</a>
+  </nav>
+
+  <div class="client-box">
+    <label for="cliente-select">Cliente</label>
+    <select id="cliente-select"></select>
+    <button type="button" id="cliente-nuevo" class="btn btn-small">Nuevo</button>
+    <button type="button" id="cliente-renombrar" class="btn btn-small">Renombrar</button>
+    <button type="button" id="cliente-eliminar" class="btn btn-small">Eliminar</button>
+  </div>
+
+  <a class="cart-link" href="#carrito" data-vista="carrito" aria-label="Ir al carrito">
+    Carrito <span id="carrito-contador" class="badge">0</span>
+  </a>
+</header>
+
+<main>
+  <p id="estado-carga" class="aviso" role="status" hidden>Cargando productos…</p>
+  <p id="estado-error" class="aviso aviso-error" role="alert" hidden></p>
+  <p id="mensaje" class="aviso" role="status" hidden></p>
+
+  <section id="vista-inicio" class="vista" aria-labelledby="titulo-inicio">
+    <div class="hero">
+      <h1 id="titulo-inicio">Empresa Avícola Bonilla</h1>
+      <p> Tecnología avícola que rinde, año tras año.</p>
+      <p> Equipos Big Dutchman calidad alemana que cuida sus aves.</p>
+      <a class="btn btn-primary" href="#catalogo" data-vista="catalogo">Comprar</a>
+    </div>
+
+    <section class="panel-cliente" aria-labelledby="titulo-cuenta">
+      <h2 id="titulo-cuenta">Tu cuenta</h2>
+      <p id="inicio-cliente-estado"></p>
+      <div id="inicio-clientes" class="chips"></div>
+      <div class="acciones-fila acciones-inicio">
+        <button type="button" id="inicio-nuevo" class="btn btn-primary">Crear cliente</button>
+        <button type="button" id="inicio-renombrar" class="btn">Renombrar</button>
+        <button type="button" id="inicio-eliminar" class="btn">Eliminar</button>
+        <a class="btn" href="#carrito" data-vista="carrito">Ver carrito y pedidos</a>
+        <a class="btn" href="#admin" data-vista="admin">Administrar productos</a>
+      </div>
+    </section>
+
+    <div class="seccion-titulo"><h2>Categorías</h2><a class="ver-mas" href="#catalogo" data-filtro="todo">Ver todo</a></div>
+    <div id="colecciones" class="colecciones"></div>
+
+    <div class="seccion-titulo"><h2>Ofertas</h2><a class="ver-mas" href="#catalogo" data-filtro="oferta">Ver más</a></div>
+    <div id="ofertas" class="grid"></div>
+
+    <div class="seccion-titulo"><h2>Nuestros equipos</h2><a class="ver-mas" href="#catalogo" data-filtro="todo">Ver más</a></div>
+    <div id="destacados" class="grid"></div>
+  </section>
+
+  <section id="vista-catalogo" class="vista" aria-labelledby="titulo-catalogo" hidden>
+    <h2 id="titulo-catalogo">Catálogo</h2>
+    <form id="filtros" class="filtros">
+      <div class="campo">
+        <label for="filtro-coleccion">Colección</label>
+        <select id="filtro-coleccion"></select>
+      </div>
+      <label class="check"><input type="checkbox" id="filtro-oferta"> Solo en oferta</label>
+      <label class="check"><input type="checkbox" id="filtro-stock"> Solo con stock</label>
+    </form>
+    <div id="catalogo-grid" class="grid"></div>
+  </section>
+
+  <section id="vista-detalle" class="vista" aria-labelledby="titulo-detalle" hidden>
+    <h2 id="titulo-detalle" class="sr-only">Detalle del producto</h2>
+    <article id="detalle-producto" class="detalle"></article>
+    <h2>También te puede gustar</h2>
+    <div id="relacionados" class="grid"></div>
+  </section>
+
+  <section id="vista-carrito" class="vista" aria-labelledby="titulo-carrito" hidden>
+    <h2 id="titulo-carrito">Carrito</h2>
+    <div id="carrito-lista"></div>
+    <div id="carrito-resumen" class="resumen"></div>
+    <div id="confirmacion" class="confirmacion" hidden></div>
+    <h2>Historial de pedidos</h2>
+    <div id="historial"></div>
+  </section>
+
+  <section id="vista-admin" class="vista" aria-labelledby="titulo-admin" hidden>
+    <h2 id="titulo-admin">Panel de administración</h2>
+
+    <form id="form-producto" class="form-admin" novalidate>
+      <h3>Agregar producto</h3>
+      <div class="campo">
+        <label for="p-nombre">Nombre</label>
+        <input id="p-nombre" name="nombre" type="text" required>
+        <span class="error" data-error-for="nombre"></span>
+      </div>
+      <div class="campo">
+        <label for="p-precio">Precio ($)</label>
+        <input id="p-precio" name="precio" type="number" min="0.01" step="0.01" required>
+        <span class="error" data-error-for="precio"></span>
+      </div>
+      <div class="campo">
+        <label for="p-oferta">Precio de oferta ($, opcional)</label>
+        <input id="p-oferta" name="precioOferta" type="number" min="0.01" step="0.01">
+        <span class="error" data-error-for="precioOferta"></span>
+      </div>
+      <div class="campo">
+        <label for="p-stock">Stock</label>
+        <input id="p-stock" name="stock" type="number" min="0" step="1" required>
+        <span class="error" data-error-for="stock"></span>
+      </div>
+      <div class="campo">
+        <label for="p-coleccion">Colección</label>
+        <select id="p-coleccion" name="coleccion" required></select>
+        <span class="error" data-error-for="coleccion"></span>
+      </div>
+      <div class="campo">
+        <label for="p-imagen">Ruta de la imagen</label>
+        <input id="p-imagen" name="imagen" type="text" placeholder="img/producto.jpg" required>
+        <span class="error" data-error-for="imagen"></span>
+      </div>
+      <div class="campo campo-ancho">
+        <label for="p-descripcion">Descripción</label>
+        <textarea id="p-descripcion" name="descripcion" rows="3"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Agregar producto</button>
+    </form>
+
+    <h3>Todos los productos</h3>
+    <div class="tabla-scroll">
+      <table class="tabla">
+        <thead>
+          <tr><th>Producto</th><th>Colección</th><th>Precio</th><th>Oferta</th><th>Stock</th><th>Acciones</th></tr>
+        </thead>
+        <tbody id="admin-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<dialog id="dialogo-cliente">
+  <form id="form-cliente" method="dialog" novalidate>
+    <h2 id="dialogo-titulo">Nuevo cliente</h2>
+    <div class="campo">
+      <label for="cliente-nombre">Nombre del cliente</label>
+      <input id="cliente-nombre" type="text" minlength="3" maxlength="30" required>
+      <span class="error" id="cliente-error"></span>
+    </div>
+    <div class="acciones">
+      <button type="button" id="cliente-cancelar" class="btn">Cancelar</button>
+      <button type="submit" class="btn btn-primary">Guardar</button>
+    </div>
+  </form>
+</dialog>
+
+<footer class="site-footer">
+  <div class="footer-cols">
+    <div>
+      <h2>Tienda</h2>
+      <ul>
+        <li><a href="#inicio" data-vista="inicio">Inicio</a></li>
+        <li><a href="#catalogo" data-vista="catalogo">Catálogo</a></li>
+        <li><a href="#admin" data-vista="admin">Administración</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Mi cuenta</h2>
+      <ul>
+        <li><a href="#carrito" data-vista="carrito">Carrito y pedidos</a></li>
+        <li><a href="#inicio" data-vista="inicio">Crear o cambiar de cliente</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Misión</h2>
+      <p>Equipos Big Dutchman de alta gama y asesoría confiable para una producción avícola más eficiente y rentable.</p>
+    </div>
+  </div>
+  <p class="footer-legal">© 2026 Empresa Avícola Bonilla. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
